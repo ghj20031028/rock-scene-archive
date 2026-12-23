@@ -1,12 +1,12 @@
 {
   "name": "rock-scene-archive",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
     "deploy": "npm run build && wrangler deploy",
-    "test": "node tests/social.test.mjs",
+    "test": "node tests/social.test.mjs && node tests/music.test.mjs",
     "db:migrate": "wrangler d1 migrations apply DB --remote"
   },
   "devDependencies": {
@@ -24,3 +24,4 @@
     "sharp"
   ]
 }
+

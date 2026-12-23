@@ -166,3 +166,34 @@ footer{color:#7b8399;border-color:#dce1eb}
 @media (max-width:1200px){.intro{padding-left:20px;padding-right:20px}.stat{min-width:77px}}
 @media (max-width:980px){.stat strong,.stat:first-child strong{font-size:28px}.detail-inner{padding:24px}.graph-actions button{padding:6px 7px}}
 @media (max-width:620px){.masthead{box-shadow:none}.brand-title{font-size:23px}.intro{padding:24px 15px}.intro h1{font-size:32px;font-weight:950;line-height:1.24;letter-spacing:-1px}.stats{padding:12px 6px}.stat strong,.stat:first-child strong{font-size:27px}.stat{min-width:0}.workspace{border-radius:13px}.sidebar{padding:10px}.graph-top{padding:11px}.graph-actions button{padding:6px;font-size:11px}.detail-inner{padding:18px}.detail-header .avatar{width:68px;height:68px}.person-card{border-radius:12px}.person-card .card-avatar{width:42px;height:42px}.section-head h2{font-size:27px}}
+
+/* Top-bar mini record player. Audio never autoplays. */
+.masthead{gap:14px}
+.music-player{position:relative;display:flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid #dce0ed;background:#f5f6fb;border-radius:16px;min-width:0;max-width:320px;flex:0 1 288px;color:#252c46}
+.music-disc{width:40px;height:40px;flex:0 0 40px;border-radius:50%;padding:0;display:grid;place-items:center;background:repeating-radial-gradient(circle,#151c32 0 3px,#2c354b 4px,#171e33 5px);border:1px solid #1d2946;box-shadow:0 2px 5px #363e6d30}
+.music-disc:hover{background:repeating-radial-gradient(circle,#243151 0 3px,#485572 4px,#243151 5px);border-color:#555fc3}
+.music-glyph{display:grid;place-items:center;border-radius:50%;width:22px;height:22px;background:#d7f66d;color:#20263e;font-size:12px;font-weight:900;line-height:1;padding:0}
+.is-playing .music-disc{animation:music-spin 3.2s linear infinite}
+.is-playing .music-glyph{animation:music-spin 3.2s linear infinite reverse}
+@keyframes music-spin{to{transform:rotate(360deg)}}
+.music-info{flex:1;min-width:55px;display:flex;flex-direction:column;gap:1px}
+.music-track{font-size:12px;line-height:1.25;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.music-artist{font-size:10px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#656e89;text-decoration:none}
+.music-artist:hover{color:var(--accent);text-decoration:underline}
+.music-control{display:grid;place-items:center;width:27px;height:32px;min-width:27px;border:0;background:transparent;font-size:22px;line-height:1;padding:0;border-radius:8px;color:#505987}
+.music-control:hover{background:#e6e9ff;color:var(--accent)}
+.music-seek,.music-volume{padding:0;margin:0;background:transparent;border:0;height:9px;accent-color:var(--accent);cursor:pointer;min-width:0}
+.music-seek{width:100%;display:block;margin-top:3px;--progress:0%}
+.music-seek:disabled{cursor:default;opacity:.4}
+.music-volume-wrap{display:flex;align-items:center;gap:1px;flex-shrink:0}
+.music-mute{font-size:15px}
+.music-volume{width:43px}
+.music-status{position:absolute;top:calc(100% + 5px);right:0;z-index:100;background:#fff;padding:7px 10px;border:1px solid #dfe3f0;border-radius:9px;font-size:11px;box-shadow:0 4px 18px #242b4c16;white-space:nowrap;color:#535e78}
+.music-status:empty{display:none}
+#musicLicenses{font-size:13px;margin-bottom:0;line-height:1.65}#musicLicenses a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:1260px){.masthead .header-end{display:none}.masthead .nav button{padding-left:11px;padding-right:11px}}
+@media (max-width:900px){.music-player{flex-basis:240px}.music-volume{width:36px}.music-player{gap:3px}.masthead{gap:8px}.masthead .nav button{padding-left:8px;padding-right:8px}}
+@media (max-width:740px){.masthead{height:auto;flex-wrap:wrap;padding:12px 15px;gap:9px}.masthead .nav{order:3;width:100%;height:38px;justify-content:space-between;overflow:auto}.masthead .nav button{padding:5px 7px}.music-player{margin-left:auto;flex-basis:260px}}
+@media (max-width:500px){.masthead{padding:12px 15px 0;flex-direction:column;align-items:stretch}.music-player{flex:0 0 auto;width:100%;max-width:none;margin:0;gap:7px}.music-disc{width:35px;height:35px;flex-basis:35px}.music-volume{width:65px}.music-track{font-size:13px}.music-artist{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.is-playing .music-disc,.is-playing .music-glyph{animation:none}}
+

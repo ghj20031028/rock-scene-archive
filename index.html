@@ -175,6 +175,36 @@ footer{color:#7b8399;border-color:#dce1eb}
 @media (max-width:1200px){.intro{padding-left:20px;padding-right:20px}.stat{min-width:77px}}
 @media (max-width:980px){.stat strong,.stat:first-child strong{font-size:28px}.detail-inner{padding:24px}.graph-actions button{padding:6px 7px}}
 @media (max-width:620px){.masthead{box-shadow:none}.brand-title{font-size:23px}.intro{padding:24px 15px}.intro h1{font-size:32px;font-weight:950;line-height:1.24;letter-spacing:-1px}.stats{padding:12px 6px}.stat strong,.stat:first-child strong{font-size:27px}.stat{min-width:0}.workspace{border-radius:13px}.sidebar{padding:10px}.graph-top{padding:11px}.graph-actions button{padding:6px;font-size:11px}.detail-inner{padding:18px}.detail-header .avatar{width:68px;height:68px}.person-card{border-radius:12px}.person-card .card-avatar{width:42px;height:42px}.section-head h2{font-size:27px}}
+
+/* Top-bar mini record player. Audio never autoplays. */
+.masthead{gap:14px}
+.music-player{position:relative;display:flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid #dce0ed;background:#f5f6fb;border-radius:16px;min-width:0;max-width:320px;flex:0 1 288px;color:#252c46}
+.music-disc{width:40px;height:40px;flex:0 0 40px;border-radius:50%;padding:0;display:grid;place-items:center;background:repeating-radial-gradient(circle,#151c32 0 3px,#2c354b 4px,#171e33 5px);border:1px solid #1d2946;box-shadow:0 2px 5px #363e6d30}
+.music-disc:hover{background:repeating-radial-gradient(circle,#243151 0 3px,#485572 4px,#243151 5px);border-color:#555fc3}
+.music-glyph{display:grid;place-items:center;border-radius:50%;width:22px;height:22px;background:#d7f66d;color:#20263e;font-size:12px;font-weight:900;line-height:1;padding:0}
+.is-playing .music-disc{animation:music-spin 3.2s linear infinite}
+.is-playing .music-glyph{animation:music-spin 3.2s linear infinite reverse}
+@keyframes music-spin{to{transform:rotate(360deg)}}
+.music-info{flex:1;min-width:55px;display:flex;flex-direction:column;gap:1px}
+.music-track{font-size:12px;line-height:1.25;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.music-artist{font-size:10px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#656e89;text-decoration:none}
+.music-artist:hover{color:var(--accent);text-decoration:underline}
+.music-control{display:grid;place-items:center;width:27px;height:32px;min-width:27px;border:0;background:transparent;font-size:22px;line-height:1;padding:0;border-radius:8px;color:#505987}
+.music-control:hover{background:#e6e9ff;color:var(--accent)}
+.music-seek,.music-volume{padding:0;margin:0;background:transparent;border:0;height:9px;accent-color:var(--accent);cursor:pointer;min-width:0}
+.music-seek{width:100%;display:block;margin-top:3px;--progress:0%}
+.music-seek:disabled{cursor:default;opacity:.4}
+.music-volume-wrap{display:flex;align-items:center;gap:1px;flex-shrink:0}
+.music-mute{font-size:15px}
+.music-volume{width:43px}
+.music-status{position:absolute;top:calc(100% + 5px);right:0;z-index:100;background:#fff;padding:7px 10px;border:1px solid #dfe3f0;border-radius:9px;font-size:11px;box-shadow:0 4px 18px #242b4c16;white-space:nowrap;color:#535e78}
+.music-status:empty{display:none}
+#musicLicenses{font-size:13px;margin-bottom:0;line-height:1.65}#musicLicenses a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:1260px){.masthead .header-end{display:none}.masthead .nav button{padding-left:11px;padding-right:11px}}
+@media (max-width:900px){.music-player{flex-basis:240px}.music-volume{width:36px}.music-player{gap:3px}.masthead{gap:8px}.masthead .nav button{padding-left:8px;padding-right:8px}}
+@media (max-width:740px){.masthead{height:auto;flex-wrap:wrap;padding:12px 15px;gap:9px}.masthead .nav{order:3;width:100%;height:38px;justify-content:space-between;overflow:auto}.masthead .nav button{padding:5px 7px}.music-player{margin-left:auto;flex-basis:260px}}
+@media (max-width:500px){.masthead{padding:12px 15px 0;flex-direction:column;align-items:stretch}.music-player{flex:0 0 auto;width:100%;max-width:none;margin:0;gap:7px}.music-disc{width:35px;height:35px;flex-basis:35px}.music-volume{width:65px}.music-track{font-size:13px}.music-artist{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.is-playing .music-disc,.is-playing .music-glyph{animation:none}}
 </style>
 </head>
 <body>
@@ -183,6 +213,13 @@ footer{color:#7b8399;border-color:#dce1eb}
   <nav class="nav" aria-label="主要导航">
     <button data-page="graph" class="nav-active">关系图谱</button><button data-page="people">人物档案</button><button data-page="stories">故事年表</button><button data-page="sources">参考来源</button>
   </nav>
+  <section class="music-player" id="musicPlayer" aria-label="背景音乐播放器">
+    <button class="music-disc" id="musicToggle" type="button" aria-label="播放音乐" title="播放音乐" aria-pressed="false"><span class="music-glyph" aria-hidden="true">▶</span></button>
+    <div class="music-info"><div class="music-track" id="musicTitle">背景音乐</div><a id="musicArtist" class="music-artist" target="_blank" rel="noopener noreferrer">摇滚歌单</a><input type="range" id="musicSeek" class="music-seek" min="0" max="100" value="0" step="0.1" aria-label="播放进度" disabled></div>
+    <button class="music-control" id="musicPrev" type="button" aria-label="上一首" title="上一首">‹</button><button class="music-control" id="musicNext" type="button" aria-label="下一首" title="下一首">›</button>
+    <div class="music-volume-wrap"><button class="music-control music-mute" id="musicMute" type="button" aria-label="静音" title="静音" aria-pressed="false">♪</button><input type="range" id="musicVolume" class="music-volume" min="0" max="100" value="35" aria-label="音乐音量"></div>
+    <span class="music-status" id="musicStatus" aria-live="polite"></span><audio id="musicAudio" preload="none" hidden></audio>
+  </section>
   <div class="header-end"><a href="https://mp.weixin.qq.com/s/CwueVCCv2JdkiBQfJ2wlJQ" target="_blank" rel="noopener">阅读原文 <span>↗</span></a></div>
 </header>
 <section class="intro">
@@ -226,7 +263,7 @@ footer{color:#7b8399;border-color:#dce1eb}
   <section id="sourcesPage" class="page" hidden>
     <div class="section-head"><div><h2>参考来源</h2><p>依据原文主线，并结合人物访谈、作品资料、公开报道与豆瓣音乐唱片条目进行补充。</p></div></div>
     <div class="source-warning"><b>资料边界</b><p>原文包含作者的推测与私人传闻，本站只整理有意义的公开创作关系与可核实的关系事实；未找到独立来源的非敏感线索以虚线和“原文线索”标注，不作为既定事实。豆瓣月亮组检索未得到可核实、可引用的独立材料，因此没有把讨论帖中的传闻写入图谱。年龄按公开出生日期计算；缺失的日期不猜测。人物头像在网站发布时已压缩并嵌入，不向其他网站请求图片；暂未获得可用照片的人物以姓名缩写呈现。</p></div>
-    <div class="source-grid" id="sourceGrid"></div><section id="imageLicenses" class="source-warning" style="margin-top:20px" hidden><b>图片许可</b><ul id="imageLicenseItems"></ul></section>
+    <div class="source-grid" id="sourceGrid"></div><section id="imageLicenses" class="source-warning" style="margin-top:20px" hidden><b>图片许可</b><ul id="imageLicenseItems"></ul></section><section class="source-warning" style="margin-top:20px"><b>背景音乐与许可</b><ul id="musicLicenses"></ul></section>
   </section>
 </main>
 <dialog id="personDialog"><div id="dialogContent"></div><button class="dialog-close" title="关闭" aria-label="关闭">×</button></dialog>
@@ -936,5 +973,77 @@ new ResizeObserver(()=>{if(activePage==="graph")fitGraph()}).observe(svg);
 init();
 const linkedPerson=socialDeepLink();if(linkedPerson&&byId[linkedPerson]&&byId[linkedPerson].group!=="event")selectNode(linkedPerson,{fit:true});
 
+</script><script>/* Compact, opt-in background music. All audio is requested only upon play. */
+(()=>{
+  const TRACKS = [{"id":"ghost-surf-rock","title":"Ghost Surf Rock","artist":"Loyalty Freak Music","license":"CC0 1.0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","creditUrl":"https://freemusicarchive.org/music/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/Ghost_Surf_Rock","sources":[{"ext":"mp3","url":"https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/Loyalty_Freak_Music_-_13_-_Ghost_Surf_Rock.mp3"},{"ext":"ogg","url":"https://upload.wikimedia.org/wikipedia/commons/1/12/Loyalty_Freak_Music_-_13_-_Ghost_Surf_Rock.ogg"}],"urls":["https://files.freemusicarchive.org/storage-freemusicarchive-org/music/Music_for_Video/Loyalty_Freak_Music/WITCHY_BATTY_SPOOKY_HALLOWEEN_IN_SEPTEMBER_/Loyalty_Freak_Music_-_13_-_Ghost_Surf_Rock.mp3","https://upload.wikimedia.org/wikipedia/commons/1/12/Loyalty_Freak_Music_-_13_-_Ghost_Surf_Rock.ogg"]},{"id":"sax-rock-and-roll","title":"Sax, Rock, and Roll","artist":"Kevin MacLeod","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","creditUrl":"https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Sax,_Rock,_and_Roll.ogg","sources":[{"ext":"ogg","url":"https://upload.wikimedia.org/wikipedia/commons/0/0c/Kevin_MacLeod_-_Sax%2C_Rock%2C_and_Roll.ogg"},{"ext":"mp3","url":"https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sax%20Rock%20and%20Roll.mp3"}],"urls":["https://upload.wikimedia.org/wikipedia/commons/0/0c/Kevin_MacLeod_-_Sax%2C_Rock%2C_and_Roll.ogg","https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sax%20Rock%20and%20Roll.mp3"]}];
+  const get=id=>document.getElementById(id);
+  const player=get("musicPlayer"),audio=get("musicAudio"),toggle=get("musicToggle"),title=get("musicTitle"),artist=get("musicArtist"),seek=get("musicSeek"),status=get("musicStatus"),volume=get("musicVolume"),mute=get("musicMute");
+  if(!player||!audio||!TRACKS.length){if(player)player.hidden=true;return}
+  let index=0,sourceIndex=0,started=false,wanted=false,generation=0;
+  const track=()=>TRACKS[index];
+  audio.volume=0.35;
+  // Link credits separately so title and artist remain compact.
+  const licenses=get("musicLicenses");
+  TRACKS.forEach(t=>{
+    const li=document.createElement("li"),record=document.createElement("a"),license=document.createElement("a");
+    record.textContent=t.title+" — "+t.artist;record.href=t.creditUrl;record.target="_blank";record.rel="noopener noreferrer";
+    license.textContent=t.license;license.href=t.licenseUrl;license.target="_blank";license.rel="noopener noreferrer";
+    li.append(record," · ",license," · 未改动原录音");licenses.append(li);
+  });
+  function showTrack(){
+    title.textContent=track().title;title.title=track().title;
+    artist.textContent=track().artist;artist.href=track().creditUrl;artist.title=track().artist+" · "+track().license;
+    seek.value=0;seek.disabled=true;status.textContent="";
+  }
+  function showState(){
+    const active=wanted&&!audio.paused;
+    player.classList.toggle("is-playing",active);
+    toggle.querySelector(".music-glyph").textContent=wanted?"Ⅱ":"▶";
+    toggle.setAttribute("aria-pressed",String(wanted));toggle.setAttribute("aria-label",wanted?"暂停音乐":"播放音乐");toggle.title=wanted?"暂停音乐":"播放音乐";
+  }
+  function stopFailed(message){wanted=false;status.textContent=message;showState()}
+  function start(){
+    if(!wanted)return;
+    const token=++generation;
+    if(!started){
+      const url=track().urls[sourceIndex];
+      if(!url){stopFailed("音源暂不可用，请尝试下一首");return}
+      audio.src=location.protocol==="file:"&&url.startsWith("/")?track().sources[0].url:url;
+      started=true;
+    }
+    status.textContent="正在加载音乐…";showState();
+    Promise.resolve(audio.play()).then(()=>{if(token===generation&&wanted){status.textContent="";showState()}}).catch(err=>{
+      if(token!==generation||!wanted)return;
+      if(err?.name==="NotAllowedError"){stopFailed("请再次点击播放");return}
+      sourceFailed();
+    });
+  }
+  function sourceFailed(){
+    if(!wanted||!started)return;
+    started=false;generation++;sourceIndex++;
+    if(sourceIndex<track().urls.length)start();else{audio.pause();stopFailed("音源暂不可用，请切歌重试")}
+  }
+  function switchTrack(offset,play=wanted){
+    generation++;wanted=false;started=false;audio.pause();audio.removeAttribute("src");audio.load();
+    index=(index+offset+TRACKS.length)%TRACKS.length;sourceIndex=0;showTrack();wanted=play;showState();if(play)start();
+  }
+  toggle.addEventListener("click",()=>{
+    if(wanted){wanted=false;generation++;audio.pause();status.textContent="";showState();return}
+    wanted=true;if(sourceIndex>=track().urls.length){sourceIndex=0;started=false}start();
+  });
+  get("musicPrev").addEventListener("click",()=>switchTrack(-1));get("musicNext").addEventListener("click",()=>switchTrack(1));
+  audio.addEventListener("play",showState);audio.addEventListener("pause",showState);
+  audio.addEventListener("playing",()=>{if(wanted){status.textContent="";showState()}});
+  audio.addEventListener("error",sourceFailed);audio.addEventListener("ended",()=>{if(wanted)switchTrack(1,true)});
+  const updateSeek=()=>{const d=audio.duration;seek.disabled=!(Number.isFinite(d)&&d>0);seek.value=seek.disabled?0:100*audio.currentTime/d;seek.style.setProperty("--progress",seek.value+"%")};
+  audio.addEventListener("loadedmetadata",updateSeek);audio.addEventListener("timeupdate",updateSeek);audio.addEventListener("durationchange",updateSeek);
+  seek.addEventListener("input",()=>{if(!seek.disabled)audio.currentTime=audio.duration*Number(seek.value)/100});
+  function syncVolume(){mute.textContent=audio.muted||audio.volume===0?"×":"♪";mute.setAttribute("aria-pressed",String(audio.muted||audio.volume===0));mute.setAttribute("aria-label",audio.muted||audio.volume===0?"取消静音":"静音");mute.title=mute.getAttribute("aria-label")}
+  volume.addEventListener("input",()=>{audio.volume=Number(volume.value)/100;audio.muted=false;syncVolume()});
+  mute.addEventListener("click",()=>{if(audio.volume===0){audio.volume=.35;volume.value=35;audio.muted=false}else audio.muted=!audio.muted;syncVolume()});
+  audio.addEventListener("volumechange",syncVolume);
+  showTrack();showState();syncVolume();
+})();
 </script>
 </body></html>
+

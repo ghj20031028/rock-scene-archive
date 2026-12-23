@@ -2,6 +2,7 @@
   "name": "rock-scene-archive",
   "main": "dist/server/index.js",
   "compatibility_date": "2026-12-23",
+  "assets": {"directory": "./dist/assets"},
   "d1_databases": [
     {
       "binding": "DB",
@@ -10,3 +11,4 @@
     }
   ]
 }
+
