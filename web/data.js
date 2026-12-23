@@ -386,8 +386,8 @@ STORIES.push(
 const PORTRAITS = {};
 for(const n of NODES){if(PORTRAITS[n.id])n.photo=PORTRAITS[n.id]}
 Object.assign(GROUPS,{
- rock:{name:"摇滚音乐人",color:"#E8B76A"},film:{name:"影视创作者",color:"#CC8E79"},prod:{name:"制作与摄影",color:"#B4B68C"},pop:{name:"流行与民谣",color:"#D6ABAC"},young:{name:"后辈 / 新世代",color:"#A9D0B1"},event:{name:"乐队 / 事件",color:"#D0B894"}
+ rock:{name:"摇滚音乐人",color:"#C66B24"},film:{name:"影视创作者",color:"#D44B78"},prod:{name:"制作与摄影",color:"#248777"},pop:{name:"流行与民谣",color:"#8756C6"},young:{name:"后辈 / 新世代",color:"#3E66D4"},event:{name:"乐队 / 事件",color:"#957744"}
 });
 Object.assign(TYPES,{
- love:{name:"公开婚恋",color:"#D4817B"},family:{name:"亲属",color:"#C7A5D6"},music:{name:"音乐合作",color:"#EDBC6D"},film:{name:"影视合作",color:"#93B6C3"},friend:{name:"友谊 / 同窗",color:"#A7BD91"},event:{name:"演出 / 乐队",color:"#B8A38B"}
+ love:{name:"公开婚恋",color:"#CF426A"},family:{name:"亲属",color:"#8451C7"},music:{name:"音乐合作",color:"#326AC7"},film:{name:"影视合作",color:"#168D9D"},friend:{name:"友谊 / 同窗",color:"#5A8D36"},event:{name:"演出 / 乐队",color:"#BB792D"}
 });

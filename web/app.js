@@ -9,7 +9,7 @@ const generationCoords={dw:[210,142],wf:[485,95],gy:[55,245],ly:[755,125],dy:[62
 const coordsAll=Object.fromEntries(NODES.map(n=>[n.id,[n.x,n.y]]));
 const coordsCore=Object.fromEntries(NODES.map(n=>[n.id,coreCoords[n.id]||[n.x,n.y]]));
 const coordsGeneration=Object.fromEntries(NODES.map(n=>[n.id,generationCoords[n.id]||[n.x,n.y]]));
-let activePage="graph",mode="generation",selected="djt",chosenEdge=null,types=new Set(Object.keys(TYPES)),onlyVerified=true,neighbors=false,showLabels=true,path=null,storyFocus=null,peopleGroup="all",scale=1,tx=0,ty=0,fitScale=1,drag=null,hasDragged=false;
+let activePage="graph",mode="core",selected="zx",chosenEdge=null,types=new Set(Object.keys(TYPES)),onlyVerified=true,neighbors=false,showLabels=true,path=null,storyFocus=null,peopleGroup="all",scale=1,tx=0,ty=0,fitScale=1,drag=null,hasDragged=false;
 const svg=$("graph"),world=$("world"),edgeLayer=$("edges"),nodeLayer=$("nodeLayer"),edgeLabels=$("edgeLabels");
 const countPeople=NODES.filter(n=>n.group!=="event").length;
 function esc(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}
@@ -49,7 +49,7 @@ function renderGraph(){
    const mx=(x1+x2)/2-dy/len*offset,my=(y1+y2)/2+dx/len*offset;
    const d="M "+x1+" "+y1+" Q "+mx+" "+my+" "+x2+" "+y2;
    const linked=e.a===selected||e.b===selected,focused=chosenEdge===e||pathHasEdge(e);
-   const color=TYPES[e.type].color,opacity=path?(focused?1:.07):storyFocus?(storyFocus.includes(e.a)&&storyFocus.includes(e.b)?.9:.15):focused?1:linked?.83:.28;
+   const color=TYPES[e.type].color,opacity=path?(focused?1:.07):storyFocus?(storyFocus.includes(e.a)&&storyFocus.includes(e.b)?.9:.15):focused?1:linked?.88:.37;
    const g=svgEl("g",{class:"graph-edge",tabindex:"0",role:"button","aria-label":byId[e.a].name+"—"+byId[e.b].name+"："+e.label,"data-edge":EDGES.indexOf(e)});
    const hit=svgEl("path",{d,stroke:"transparent",fill:"none","stroke-width":14});
    const line=svgEl("path",{d,stroke:color,fill:"none","stroke-width":focused?3.8:linked?2.5:1.45,opacity,class:"edge-visible",...(isLead(e)?{"stroke-dasharray":"7 5"}:{})});
@@ -64,9 +64,9 @@ function renderGraph(){
    const g=svgEl("g",{class:"graph-node",transform:"translate("+x+" "+y+")",tabindex:"0",role:"button","aria-label":n.name+"，"+n.role,"data-node":n.id,opacity});
    const glow=svgEl("circle",{r:r+7,fill:c,opacity:high?.18:.08,class:"halo"});
    g.append(glow);if(isSel||isPath){g.append(svgEl("circle",{r:r+5,fill:"none",stroke:c,"stroke-width":1.4,opacity:".85"}))}
-   if(isEvent){g.append(svgEl("rect",{x:-r,y:-r,width:r*2,height:r*2,rx:6,transform:"rotate(45)",fill:"#423126",stroke:c,"stroke-width":1.8}));textSvg(g,"✦",0,5,{"text-anchor":"middle",fill:c,class:"initial"})}
+   if(isEvent){g.append(svgEl("rect",{x:-r,y:-r,width:r*2,height:r*2,rx:6,transform:"rotate(45)",fill:"#F7F3EA",stroke:c,"stroke-width":1.8}));textSvg(g,"✦",0,5,{"text-anchor":"middle",fill:c,class:"initial"})}
    else{
-      g.append(svgEl("circle",{r,fill:high?"#4b3326":"#38291f"}));
+      g.append(svgEl("circle",{r,fill:high?"#e4e7ff":"#edf1f8"}));
       textSvg(g,n.name[0],0,7,{"text-anchor":"middle",fill:c,class:"initial"});
       if(n.photo){
         const clip=svgEl("clipPath",{id:"portrait-"+n.id});clip.append(svgEl("circle",{r:r-2}));g.append(clip);
@@ -75,7 +75,7 @@ function renderGraph(){
       }
       g.append(svgEl("circle",{r,fill:"none",stroke:c,"stroke-width":high?3.1:2.25}));
    }
-   textSvg(g,n.name,0,r+19,{"text-anchor":"middle",class:"node-name",fill:high?c:"#f0dfbd"});
+   textSvg(g,n.name,0,r+19,{"text-anchor":"middle",class:"node-name",fill:high?c:"#242b41"});
    const title=svgEl("title");title.textContent=n.name+" · "+n.role;g.append(title);nodeLayer.append(g);
  });
  applyTransform();
@@ -143,7 +143,7 @@ function renderTimeline(){
  $("timeline").innerHTML=sorted.map(({s,i})=>'<article class="story"><div class="story-year">'+esc(s.year)+'</div><div class="story-dot"></div><div class="story-box"><h3>'+esc(s.title)+'</h3><p>'+esc(s.desc)+'</p><div class="story-people">'+s.ids.filter(id=>byId[id]).map(id=>'<button data-open-profile="'+id+'">'+esc(byId[id].name)+'</button>').join("")+'</div><div class="story-footer"><div>'+sourceHTML(s.src.slice(0,3))+'</div><button data-story="'+i+'">定位关联人物</button></div></div></article>').join("")
 }
 function focusStory(i){const s=STORIES[i];if(!s)return;closeDialog();switchPage("graph");mode="all";neighbors=false;selected=s.ids[0];storyFocus=s.ids;path=null;chosenEdge=null;showSelected();renderGraph();requestAnimationFrame(()=>fitGraph(s.ids));$("pathResult").hidden=false;$("pathResult").textContent=s.year+" · "+s.title;$("clearPath").hidden=false}
-function renderSources(){$("sourceGrid").innerHTML=Object.entries(SOURCES).map(([key,s])=>'<a class="source-card" href="'+esc(s[1])+'" target="_blank" rel="noopener noreferrer"><span>'+esc(s[2])+'</span><b>'+esc(s[0])+'</b><span class="source-open">查看原始出处</span></a>').join("")}
+function renderSources(){$("sourceGrid").innerHTML=Object.entries(SOURCES).map(([key,s])=>'<a class="source-card" href="'+esc(s[1])+'" target="_blank" rel="noopener noreferrer"><span>'+esc(s[2])+'</span><b>'+esc(s[0])+'</b><span class="source-open">查看原始出处</span></a>').join("");const required=NODES.filter(n=>n.photo?.credit);$("imageLicenses").hidden=!required.length;$("imageLicenseItems").innerHTML=required.map(n=>{const c=n.photo.credit;return '<li>'+esc(n.name)+'　'+esc(c.author)+' · <a href="'+esc(c.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(c.license)+'</a> · <a href="'+esc(c.page)+'" target="_blank" rel="noopener noreferrer">许可资料</a>（头像已缩放、转换格式，按原许可分享）</li>'}).join("")}
 function closeDialog(){if($("personDialog").open)$("personDialog").close()}
 function init(){
  $("stats").innerHTML=[[countPeople,"人物"],[EDGES.length,"关系"],[STORIES.length,"年代故事"]].map(([n,l])=>'<div class="stat"><strong>'+n+'</strong><span>'+l+'</span></div>').join("");
@@ -169,7 +169,7 @@ $("verifiedOnly").onchange=e=>{onlyVerified=e.target.checked;chosenEdge=null;pat
 $("coreMode").onclick=()=>{mode="core";neighbors=false;path=null;storyFocus=null;if(!coreIDs.has(selected))selected="zx";showSelected();renderGraph();fitGraph()};
 $("generationMode").onclick=()=>{mode="generation";neighbors=false;path=null;storyFocus=null;chosenEdge=null;selected="djt";showSelected();renderGraph();fitGraph()};
 $("allMode").onclick=()=>{mode="all";neighbors=false;path=null;storyFocus=null;renderFilters();renderGraph();fitGraph()};
-$("resetFilters").onclick=()=>{mode="generation";selected="djt";chosenEdge=null;neighbors=false;onlyVerified=true;types=new Set(Object.keys(TYPES));path=null;storyFocus=null;showLabels=true;$("pathResult").hidden=true;$("clearPath").hidden=true;$("search").value="";graphSearch();showSelected();renderGraph();fitGraph()};
+$("resetFilters").onclick=()=>{mode="core";selected="zx";chosenEdge=null;neighbors=false;onlyVerified=true;types=new Set(Object.keys(TYPES));path=null;storyFocus=null;showLabels=true;$("pathResult").hidden=true;$("clearPath").hidden=true;$("search").value="";graphSearch();showSelected();renderGraph();fitGraph()};
 $("search").addEventListener("input",graphSearch);
 $("search").addEventListener("keydown",e=>{if(e.key==="Enter"){const first=$("suggestions").querySelector("button");if(first)first.click()}if(e.key==="Escape"){$("search").value="";graphSearch()}});
 $("clearSearch").onclick=()=>{$("search").value="";graphSearch();$("search").focus()};

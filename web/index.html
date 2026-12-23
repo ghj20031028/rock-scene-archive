@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#2A1E18">
+<meta name="theme-color" content="#F4F5F8">
 <meta name="referrer" content="no-referrer">
 <title>滚圈那些事儿 · 人物关系图谱</title>
 <meta name="description" content="从周迅、窦唯、王菲到张亚东，探索中国摇滚圈的人物关系、作品与年代故事。">
@@ -28,7 +28,7 @@
         <div class="sidehead"><h2>探索图谱</h2><button class="icon-btn mobile-hide" id="resetFilters" title="重置筛选">↺</button></div>
         <label class="search"><span class="search-icon"></span><input id="search" placeholder="搜索人物、乐队、作品" autocomplete="off"><button id="clearSearch" title="清除搜索" hidden>×</button></label>
         <div id="suggestions" class="suggestions" hidden></div>
-        <div class="sidebar-section"><div class="section-caption">探索范围</div><div class="segmented"><button id="coreMode">经典</button><button id="generationMode" class="selected">代际</button><button id="allMode">全部</button></div></div>
+        <div class="sidebar-section"><div class="section-caption">探索范围</div><div class="segmented"><button id="coreMode" class="selected">经典</button><button id="generationMode">代际</button><button id="allMode">全部</button></div></div>
         <div class="sidebar-section"><div class="section-caption">关系类型 <button class="text-btn" id="toggleTypes">全选 / 清空</button></div><div id="typeFilters"></div></div>
         <label class="check-row evidence"><input type="checkbox" id="verifiedOnly" checked><span>隐藏待核原文线索</span></label>
         <div class="sidebar-section"><div class="section-caption">核心人物</div><div class="person-list" id="coreList"></div></div>
@@ -37,7 +37,7 @@
       <div class="graph-area">
         <div class="graph-top"><div><h2>人物关系网络</h2><div class="muted" id="graphCount"></div></div><div class="graph-actions"><button id="neighbor" title="切换为当前人物的直接关系">仅看关联</button><button id="labels" class="active" title="关系标签">关系标签</button><button id="fit" title="恢复适合屏幕的缩放">全景</button></div></div>
         <div id="graphViewport" class="graph-viewport">
-          <svg id="graph" role="img" aria-label="中国摇滚圈人物关系图谱" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#69543b" opacity=".6"/></pattern></defs><rect id="bg" width="100%" height="100%" fill="url(#dots)"/><g id="world"><g id="edges"></g><g id="edgeLabels"></g><g id="nodeLayer"></g></g></svg>
+          <svg id="graph" role="img" aria-label="中国摇滚圈人物关系图谱" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#B7C0D7" opacity=".45"/></pattern></defs><rect id="bg" width="100%" height="100%" fill="url(#dots)"/><g id="world"><g id="edges"></g><g id="edgeLabels"></g><g id="nodeLayer"></g></g></svg>
           <div id="empty" class="empty" hidden>没有符合筛选的关系，请调整筛选条件。</div>
           <div class="graph-key" id="groupLegend"></div>
           <div class="zoom-controls"><button id="plus" aria-label="放大">+</button><button id="minus" aria-label="缩小">−</button><button id="recenter" aria-label="适应画布">⌂</button><div id="zoomPct">100%</div></div>
@@ -58,7 +58,7 @@
   <section id="sourcesPage" class="page" hidden>
     <div class="section-head"><div><h2>参考来源</h2><p>依据原文主线，并结合人物访谈、作品资料、公开报道与豆瓣音乐唱片条目进行补充。</p></div></div>
     <div class="source-warning"><b>资料边界</b><p>原文包含作者的推测与私人传闻，本站只整理有意义的公开创作关系与可核实的关系事实；未找到独立来源的非敏感线索以虚线和“原文线索”标注，不作为既定事实。豆瓣月亮组检索未得到可核实、可引用的独立材料，因此没有把讨论帖中的传闻写入图谱。年龄按公开出生日期计算；缺失的日期不猜测。人物头像在网站发布时已压缩并嵌入，不向其他网站请求图片；暂未获得可用照片的人物以姓名缩写呈现。</p></div>
-    <div class="source-grid" id="sourceGrid"></div>
+    <div class="source-grid" id="sourceGrid"></div><section id="imageLicenses" class="source-warning" style="margin-top:20px" hidden><b>图片许可</b><ul id="imageLicenseItems"></ul></section>
   </section>
 </main>
 <dialog id="personDialog"><div id="dialogContent"></div><button class="dialog-close" title="关闭" aria-label="关闭">×</button></dialog>
