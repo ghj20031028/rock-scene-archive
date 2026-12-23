@@ -56,7 +56,7 @@ export default {
     const u=new URL(request.url);
     if(u.pathname==="/"||u.pathname==="/index.html"){
       if(request.method!=="GET"&&request.method!=="HEAD")return new Response("Method Not Allowed",{status:405});
-      return new Response(request.method==="HEAD"?null:SITE_HTML,{headers:{"Content-Type":"text/html; charset=UTF-8","Cache-Control":"no-cache","Referrer-Policy":"no-referrer","X-Content-Type-Options":"nosniff","Content-Security-Policy":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src https: data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"}});
+      return new Response(request.method==="HEAD"?null:SITE_HTML,{headers:{"Content-Type":"text/html; charset=UTF-8","Cache-Control":"no-cache","Referrer-Policy":"no-referrer","X-Content-Type-Options":"nosniff","Content-Security-Policy":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"}});
     }
     const match=u.pathname.match(/^\/api\/people\/([a-z0-9]+)\/(social|like|comments)(?:\/([0-9a-f-]{36}))?$/);
     if(!match||!PERSON_SET.has(match[1]))return output(request,null,{error:"未找到该人物或接口。"},404);

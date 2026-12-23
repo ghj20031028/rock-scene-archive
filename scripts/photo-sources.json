@@ -1,0 +1,722 @@
+[
+  {
+    "id": "zx",
+    "name": "周迅",
+    "groupPhoto": false,
+    "title": "Zhou Xun Professional Portrait",
+    "candidates": [
+      {
+        "url": "https://www.hytvb.cn/uploadfile/202305/2e975ce47cb0bb2.jpg",
+        "page": "https://www.hytvb.cn/articlepage/1716.html"
+      },
+      {
+        "url": "https://kimzolciakwedding.com/wp-content/uploads/2024/11/149da09e32.jpg",
+        "page": "https://kimzolciakwedding.com/zhou-xun-the-ethereal-beauty-of-chinese-cinema/"
+      }
+    ]
+  },
+  {
+    "id": "dp",
+    "name": "窦鹏",
+    "groupPhoto": false,
+    "title": "Dou Peng at the Piano",
+    "candidates": [
+      {
+        "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/e83fa27b23494d20a8765aa6abb1b998~tplv-xv4ileqgde-resize-w%3A750.image",
+        "page": "https://m.baike.com/wikiid/7349895525464779212"
+      }
+    ]
+  },
+  {
+    "id": "dw",
+    "name": "窦唯",
+    "groupPhoto": false,
+    "title": "Dou Wei Profile Portrait",
+    "candidates": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/97/35/6e/97356e61-1ca9-e61e-c2b9-b306c9af4728/mzl.orafmhqs.jpg/2400x2400bb.jpg",
+        "page": "https://www.shazam.com/artist/dou-wei/368659167"
+      }
+    ]
+  },
+  {
+    "id": "wf",
+    "name": "王菲",
+    "groupPhoto": false,
+    "title": "Faye Wong Live in Hong Kong 1995",
+    "candidates": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d9/da/f5/d9daf550-3c5f-0c1b-9d75-0b69daa7db33/pr_source.png/800x800cc.jpg",
+        "page": "https://www.shazam.com/song/1442936958/e5a4a2e4b8ade4baba-live-in-hong-kong-1995"
+      },
+      {
+        "url": "https://media.fstatic.com/NBE7q28QLwybNX_fN-p2m3JAnw8%3D/full-fit-in/290x478/media/artists/avatar/2017/11/faye-wong_a93381.jpg",
+        "page": "https://filmow.com/faye-wong-a93381/"
+      }
+    ]
+  },
+  {
+    "id": "yd",
+    "name": "张亚东",
+    "groupPhoto": false,
+    "title": "Zhang Yadong Portrait",
+    "candidates": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/1d/79/c1/1d79c127-2889-a0ea-fbb6-452b736be83d/mza_6362418365267660696.png/486x486bb.png",
+        "page": "https://music.apple.com/hk/artist/%E5%BC%B5%E4%BA%9E%E6%9D%B1/202416030"
+      }
+    ]
+  },
+  {
+    "id": "ps",
+    "name": "朴树",
+    "groupPhoto": false,
+    "title": "Pu Shu’s Reflective Portrait",
+    "candidates": [
+      {
+        "url": "https://k.sinaimg.cn/n/fashion/transform/445/w630h615/20200716/54d8-iwpcxkr2746946.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
+        "page": "https://fashion.sina.cn/2020-07-20/detail-iivhuipn3382272.d.html?vt=4"
+      },
+      {
+        "url": "https://bkimg.cdn.bcebos.com/pic/faf2b2119313b07eabf29d0a01d7912397dd8c61",
+        "page": "https://wapbaike.baidu.com/tashuo/browse/content?id=6937242836c80f08a1384780"
+      }
+    ]
+  },
+  {
+    "id": "jh",
+    "name": "贾宏声",
+    "groupPhoto": false,
+    "title": "Portrait of Jia Hongsheng",
+    "candidates": [
+      {
+        "url": "https://media.bjnews.com.cn/image/2020/07/05/4943765903985684205.jpg",
+        "page": "https://m.bjnews.com.cn/detail/159390888115857.html"
+      }
+    ]
+  },
+  {
+    "id": "ly",
+    "name": "李亚鹏",
+    "groupPhoto": false,
+    "title": "Portrait of Li Yapeng",
+    "candidates": [
+      {
+        "url": "https://bkimg.cdn.bcebos.com/smart/7af40ad162d9f2d3572c32f343bc9d13632762d066d4-bkimg-process%2Cv_1%2Crw_1%2Crh_1%2Cpad_1%2Ccolor_ffffff?x-bce-process=image%2Fformat%2Cf_auto",
+        "page": "https://wapbaike.baidu.com/item/%E6%9D%8E%E4%BA%9A%E9%B9%8F/335118"
+      }
+    ]
+  },
+  {
+    "id": "sn",
+    "name": "宋宁峰",
+    "groupPhoto": false,
+    "title": "Song Ningfeng Portrait",
+    "candidates": [
+      {
+        "url": "https://image.tmdb.org/t/p/w500/nkp3NF3Skmw65K2DoB844WamOpm.jpg",
+        "page": "https://www.themoviedb.org/person/4811252"
+      }
+    ]
+  },
+  {
+    "id": "gy",
+    "name": "高原",
+    "groupPhoto": false,
+    "title": "Portrait of Gao Yuan",
+    "candidates": [
+      {
+        "url": "https://imagepphcloud.thepaper.cn/pph/image/95/80/471.jpg",
+        "page": "https://www.thepaper.cn/newsDetail_forward_9685725"
+      }
+    ]
+  },
+  {
+    "id": "jx",
+    "name": "姜昕",
+    "groupPhoto": false,
+    "title": "Jiang Xin in Studio",
+    "candidates": [
+      {
+        "url": "https://imagepphcloud.thepaper.cn/pph/image/179/402/186.jpg",
+        "page": "https://m.thepaper.cn/baijiahao_16693907"
+      }
+    ]
+  },
+  {
+    "id": "ls",
+    "name": "栾树",
+    "groupPhoto": false,
+    "title": "Luan Shu Remembers Black Panther",
+    "candidates": [
+      {
+        "url": "https://y2.ifengimg.com/975fec2b0e59ec37/2014/0102/rdn_52c528401f386.jpg",
+        "page": "https://ent.ifeng.com/fcd/special/luanshu/article/detail_2014_01/02/32671553_0.shtml"
+      }
+    ]
+  },
+  {
+    "id": "dy",
+    "name": "窦颖",
+    "groupPhoto": false,
+    "title": "新浪娱乐旧闻转载：窦颖资料图片",
+    "candidates": [
+      {
+        "url": "https://www.ofaye.com/attachment/3/d0/a3d4208b9ac5b49a/800.jpg",
+        "page": "https://www.ofaye.com/news/iIhMLI.html"
+      }
+    ]
+  },
+  {
+    "id": "qy",
+    "name": "瞿颖",
+    "groupPhoto": false,
+    "title": "Qu Ying Portrait",
+    "candidates": [
+      {
+        "url": "https://pix2.tvzhe.com/thumb/star/0/695/405x540.jpg",
+        "page": "https://www.tvmao.com/star/VyQ1"
+      }
+    ]
+  },
+  {
+    "id": "yy",
+    "name": "高圆圆",
+    "groupPhoto": false,
+    "title": "Portrait of Gao Yuanyuan",
+    "candidates": [
+      {
+        "url": "https://q4.itc.cn/images01/20240104/11627ecc464b4fd3b0b2ded649f348f6.jpeg",
+        "page": "https://www.sohu.com/a/749482473_121407863"
+      }
+    ]
+  },
+  {
+    "id": "wxm",
+    "name": "吴晓敏",
+    "groupPhoto": false,
+    "title": "Promotional Portrait of Wu Xiaomin",
+    "candidates": [
+      {
+        "url": "https://i0.sinaimg.cn/ent/v/m/2010-05-05/U2389P28T3D2948854F326DT20100505162701.jpg",
+        "page": "https://ent.sina.com.cn/v/m/2010-05-05/16272948854.shtml"
+      }
+    ]
+  },
+  {
+    "id": "qx",
+    "name": "齐溪",
+    "groupPhoto": false,
+    "title": "Qi Xi: Award-Winning Chinese Actress",
+    "candidates": [
+      {
+        "url": "https://www.iqilin.com/wp-content/uploads/2024/05/%E9%BD%8A%E6%BA%AA-Qi-Xi.webp",
+        "page": "https://www.iqilin.com/en/name-item/qi-xi/"
+      }
+    ]
+  },
+  {
+    "id": "yh",
+    "name": "咏梅",
+    "groupPhoto": false,
+    "title": "Yong Mei’s Journey from Supporting Roles to Silver Bear Winner",
+    "candidates": [
+      {
+        "url": "https://p1.ifengimg.com/2019_24/A07D1813DAB63D0C8ABFE3332DCD7E887BE8C6DF_w600_h780.jpg",
+        "page": "https://culture.ifeng.com/c/7nRu7lxDL6G"
+      }
+    ]
+  },
+  {
+    "id": "zg",
+    "name": "张永光",
+    "groupPhoto": false,
+    "title": "张永光现场打鼓",
+    "candidates": [
+      {
+        "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/507385a18455437bb861ff4ef89db9fd~tplv-xv4ileqgde-resize-w%3A750.image",
+        "page": "https://m.baike.com/wikiid/1111723601924386864"
+      }
+    ]
+  },
+  {
+    "id": "cj",
+    "name": "崔健",
+    "groupPhoto": false,
+    "title": "Cui Jian in White Cap",
+    "candidates": [
+      {
+        "url": "https://singerimg.kugou.com/uploadpic/softhead/400/20150122/20150122171107472268.jpg",
+        "page": "https://www.wenxuecity.com/blog/201808/38115/4773.html"
+      }
+    ]
+  },
+  {
+    "id": "zc",
+    "name": "张楚",
+    "groupPhoto": false,
+    "title": "Zhang Chu Portrait",
+    "candidates": [
+      {
+        "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/9a9bbcaa28814b918f0e26e8a1c49bae~tplv-xv4ileqgde-resize-w%3A750.image",
+        "page": "https://m.baike.com/wikiid/5761371444509481623"
+      }
+    ]
+  },
+  {
+    "id": "hy",
+    "name": "何勇",
+    "groupPhoto": false,
+    "title": "He Yong’s Intense Stage Presence",
+    "candidates": [
+      {
+        "url": "https://q1.itc.cn/q_70/images03/20260904/5a4ac91b179b412ba3f7022d121d2fca.png",
+        "page": "https://www.sohu.com/a/1071859885_115635"
+      }
+    ]
+  },
+  {
+    "id": "zju",
+    "name": "张炬",
+    "groupPhoto": false,
+    "title": "Tang Dynasty Bassist Zhang Ju",
+    "candidates": [
+      {
+        "url": "https://k.sinaimg.cn/n/translate/578/w830h548/20190304/N0ci-htwhfzr9302631.jpg/w700d1q75cms.jpg",
+        "page": "https://k.sina.cn/article_1991318581_76b11c3501900hexn.html?from=ent&subch=oent"
+      }
+    ]
+  },
+  {
+    "id": "ding",
+    "name": "丁武",
+    "groupPhoto": false,
+    "title": "丁武新专辑视觉形象",
+    "candidates": [
+      {
+        "url": "https://p7.itc.cn/images01/20211206/6c254cd6dfca43dd8ecc3af396971697.jpeg",
+        "page": "https://www.sohu.com/a/505866748_622291"
+      }
+    ]
+  },
+  {
+    "id": "zheng",
+    "name": "郑钧",
+    "groupPhoto": false,
+    "title": "Portrait of Zheng Jun",
+    "candidates": [
+      {
+        "url": "https://bkimg.cdn.bcebos.com/smart/024f78f0f736afc379313e081856fcc4b74543a9b405-bkimg-process%2Cv_1%2Crw_1%2Crh_1%2Cpad_1%2Ccolor_ffffff?x-bce-process=image%2Fformat%2Cf_auto",
+        "page": "https://wapbaike.baidu.com/item/%E9%83%91%E9%92%A7/245263"
+      }
+    ]
+  },
+  {
+    "id": "zhu",
+    "name": "朱洪茂",
+    "groupPhoto": false,
+    "title": "原文明确标注朱洪茂的资料图",
+    "candidates": [
+      {
+        "url": "https://p2.itc.cn/q_70/images03/20210809/951dfc319be14a38b22fd3ec4e106bd4.png",
+        "page": "https://www.sohu.com/a/482366808_121119372"
+      }
+    ]
+  },
+  {
+    "id": "lux",
+    "name": "路学长",
+    "groupPhoto": false,
+    "title": "Lu Xuechang Celebrates Best Film Win in Tokyo",
+    "candidates": [
+      {
+        "url": "https://image2.sina.com.cn/ent/m/2006-07-28/U1388P28T3D1175722F358DT20060728043622.jpg",
+        "page": "https://ent.sina.com.cn/m/2006-07-28/00481175722.html"
+      }
+    ]
+  },
+  {
+    "id": "zy",
+    "name": "张杨",
+    "groupPhoto": false,
+    "title": "Zhang Yang at the Silk Road International Film Festival",
+    "candidates": [
+      {
+        "url": "https://n.sinaimg.cn/spider20240917/273/w1080h1593/20240917/2530-d4e68805e73f820d0302eaccc02ba762.jpg",
+        "page": "https://finance.sina.com.cn/jjxw/2024-09-17/doc-incpnmte5838882.shtml"
+      }
+    ]
+  },
+  {
+    "id": "lou",
+    "name": "娄烨",
+    "groupPhoto": false,
+    "title": "Lou Ye Portrait",
+    "candidates": [
+      {
+        "url": "https://storage.googleapis.com/tghff_outland/image/photo/2024/GHFF/huge/photo_abc1e751aeefd1abbf3dfc0dc06859b0.jpeg",
+        "page": "https://www.goldenhorse.org.tw/news/detail/2262"
+      }
+    ]
+  },
+  {
+    "id": "gx",
+    "name": "高晓松",
+    "groupPhoto": false,
+    "title": "Portrait of Gao Xiaosong",
+    "candidates": [
+      {
+        "url": "https://p1-tt.byteimg.com/origin/tos-cn-i-qvj2lq49k0/c7aed367204646ef88f30e4a3caa4aff.jpg",
+        "page": "https://min.news/en/entertainment/42ed23dd93749190838ecf914418c6d9.html"
+      }
+    ]
+  },
+  {
+    "id": "ll",
+    "name": "老狼",
+    "groupPhoto": false,
+    "title": "Lao Lang Promotional Portrait",
+    "candidates": [
+      {
+        "url": "https://lineimg.omusic.com.tw/img/artist/69381.jpg?v=20260224163957",
+        "page": "https://music-tw.line.me/artist/69381"
+      }
+    ]
+  },
+  {
+    "id": "sk",
+    "name": "宋柯",
+    "groupPhoto": false,
+    "title": "Portrait of Song Ke",
+    "candidates": [
+      {
+        "url": "https://image.ku.lifeweek.com.cn/content/1/668/1512730957530299.jpg?x-oss-process=image%2Fresize%2Cw_800",
+        "page": "https://www.lifeweek.com.cn/h5/article/detail?artId=27329"
+      }
+    ]
+  },
+  {
+    "id": "hj",
+    "name": "黄觉",
+    "groupPhoto": false,
+    "title": "Portrait of Huang Jue",
+    "candidates": [
+      {
+        "url": "https://pic6.iqiyipic.com/image/20250912/c8/49/p_214552705_m_601_m1_1080_608.jpg",
+        "page": "https://www.iq.com/actor-info/huang-jue-214552705?lang=en_us"
+      }
+    ]
+  },
+  {
+    "id": "wang",
+    "name": "王学兵",
+    "groupPhoto": false,
+    "title": "Wang Xue-Bing Professional Portrait",
+    "candidates": [
+      {
+        "url": "https://image.moviecool.asia/person/m1j8X_-p19RV/photo.png",
+        "page": "https://moviecool.asia/person/m1j8X_-p19RV"
+      }
+    ]
+  },
+  {
+    "id": "cb",
+    "name": "陈建斌",
+    "groupPhoto": false,
+    "title": "Chen Jianbin Portrait",
+    "candidates": [
+      {
+        "url": "https://bkimg.cdn.bcebos.com/pic/bd3eb13533fa828ba61ee820aa475634970a314eece2?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_525%2Ch_700%2Climit_0%2Fquality%2CQ_90",
+        "page": "https://wapbaike.baidu.com/tashuolist/%E9%99%88%E5%BB%BA%E6%96%8C/11640"
+      }
+    ]
+  },
+  {
+    "id": "xie",
+    "name": "谢铁骊",
+    "groupPhoto": false,
+    "title": "Xie Tieli Reviewing a Document",
+    "candidates": [
+      {
+        "url": "https://fujian.artnchina.com/clfac/upload/36904f79ebc94757f8a8b08660253ae5.jpg",
+        "page": "https://ku.artnchina.com/news/af/48/471ece058031421196d1ff2ff1efd4b4.html"
+      }
+    ]
+  },
+  {
+    "id": "xw",
+    "name": "许巍",
+    "groupPhoto": false,
+    "title": "许巍肖像照",
+    "candidates": [
+      {
+        "url": "https://lastfm.freetls.fastly.net/i/u/ar0/d4c792eecc994aa01eaf454fd1fc29e6.jpg",
+        "page": "https://www.last.fm/zh/music/%E8%AE%B8%E5%B7%8D"
+      }
+    ]
+  },
+  {
+    "id": "gq",
+    "name": "高旗",
+    "groupPhoto": false,
+    "title": "Gao Qi: Chinese Rock Frontman",
+    "candidates": [
+      {
+        "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/1e3e48f923614c77af2b80028b660374~tplv-xv4ileqgde-resize-w%3A750.image",
+        "page": "https://m.baike.com/wikiid/7218806238485200956"
+      }
+    ]
+  },
+  {
+    "id": "wuy",
+    "name": "伍宇娟",
+    "groupPhoto": false,
+    "title": "Wu Yujuan’s Enduring Dedication to Art",
+    "candidates": [
+      {
+        "url": "https://p1-tt.byteimg.com/origin/tos-cn-i-qvj2lq49k0/a003594b05c042cbb652fe842f3eefc7.jpg",
+        "page": "https://min.news/en/entertainment/b6b5e50706fd77983ae79822191c12a5.html"
+      }
+    ]
+  },
+  {
+    "id": "xu",
+    "name": "徐静蕾",
+    "groupPhoto": false,
+    "title": "Xu Jinglei Portrait",
+    "candidates": [
+      {
+        "url": "https://images.plex.tv/photo?scale=2&size=large-480&url=https%3A%2F%2Fmetadata-static.plex.tv%2F1%2Fpeople%2F111ff7aa2c9dc06227c1409994408035.jpg",
+        "page": "https://watch.plex.tv/movie/shinjuku-incident"
+      }
+    ]
+  },
+  {
+    "id": "hb",
+    "name": "胡兵",
+    "groupPhoto": false,
+    "title": "Hu Bing Professional Portrait",
+    "candidates": [
+      {
+        "url": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/fRA80ZETo1l7d6nUcIoNq90PxtF.jpg",
+        "page": "https://www.themoviedb.org/person/1198949-hu-bing"
+      }
+    ]
+  },
+  {
+    "id": "hd",
+    "name": "胡东",
+    "groupPhoto": false,
+    "title": "胡东正式肖像照",
+    "candidates": [
+      {
+        "url": "https://pix2.tvzhe.com/thumb/star/1/207/405x540.jpg",
+        "page": "https://www.tvmao.com/star/UC5pWA%3D%3D"
+      }
+    ]
+  },
+  {
+    "id": "huang",
+    "name": "黄磊",
+    "groupPhoto": false,
+    "title": "Promotional Portrait of Huang Lei",
+    "candidates": [
+      {
+        "url": "https://img.piaowutong.com/ckfinder/userfiles/images/2025/0710/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20250710101901.jpg",
+        "page": "https://www.fsdjy.com.cn/piao/4/22023.html?v=0716115533"
+      }
+    ]
+  },
+  {
+    "id": "zhang",
+    "name": "张培仁",
+    "groupPhoto": false,
+    "title": "Zhang Pei-ren in Conversation",
+    "candidates": [
+      {
+        "url": "https://pgw.udn.com.tw/gw/photo.php?exp=3600&sh=0&sw=0&u=https%3A%2F%2Fuc.udn.com.tw%2Fphoto%2F2021%2F01%2F05%2F1%2F10769247.jpg&x=0&y=0",
+        "page": "https://500times.udn.com/wtimes/story/12670/5149728"
+      }
+    ]
+  },
+  {
+    "id": "wu",
+    "name": "王勇",
+    "groupPhoto": false,
+    "title": "王勇在1993年柏林现代艺术展现场",
+    "candidates": [
+      {
+        "url": "https://img.jiemian.com/jiemian/original/20161230/148309194086266800.jpg",
+        "page": "https://m.jiemian.com/article/1045857.html"
+      }
+    ]
+  },
+  {
+    "id": "xf",
+    "name": "谢霆锋",
+    "groupPhoto": false,
+    "title": "Nicholas Tse Spotify Portrait",
+    "candidates": [
+      {
+        "url": "https://i.scdn.co/image/ffbc9c4fb9af4636f814f35db48739d2f69d663a",
+        "page": "https://open.spotify.com/artist/5icAICPWHiBMzTJl7nUPMP"
+      }
+    ]
+  },
+  {
+    "id": "ey",
+    "name": "陈奕迅",
+    "groupPhoto": false,
+    "title": "Eason Chan Promotional Portrait",
+    "candidates": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/75/18/cc/7518ccc2-97be-ccc7-6a31-6bde42af81fb/mzl.yfyaenpa.jpg/2400x2400bb.jpg",
+        "page": "https://www.shazam.com/artist/eason-chan/137938148"
+      }
+    ]
+  },
+  {
+    "id": "zs",
+    "name": "周深",
+    "groupPhoto": false,
+    "title": "Zhou Shen Promotional Portrait",
+    "candidates": [
+      {
+        "url": "https://pbs.twimg.com/media/G5ZiUfvbwAAYkM1.jpg",
+        "page": "https://x.com/ZHOUSHEN_INTL/status/1987884395097960599"
+      }
+    ]
+  },
+  {
+    "id": "lt",
+    "name": "李彤",
+    "groupPhoto": false,
+    "title": "Li Tong, Black Panther Guitarist",
+    "candidates": [
+      {
+        "url": "https://pic.baike.soso.com/ugc/baikepic2/1284/20221112101525-1505026792_jpeg_745_496_153665.jpg/1284",
+        "page": "https://baike.sogou.com/m/fullLemma?g_ut=3&lid=65019445"
+      }
+    ]
+  },
+  {
+    "id": "og",
+    "name": "邓讴歌",
+    "groupPhoto": true,
+    "title": "现场合影：从左至右第二位为邓讴歌",
+    "candidates": [
+      {
+        "url": "https://i.typlog.com/keychangefm/8210122054_630244.jpg",
+        "page": "https://www.xiaoyuzhoufm.com/episode/6aaf10016ff98691131a8d78"
+      }
+    ]
+  },
+  {
+    "id": "liliang",
+    "name": "李延亮",
+    "groupPhoto": false,
+    "title": "Li Yenliang on Stage",
+    "candidates": [
+      {
+        "url": "https://p1-tt.byteimg.com/origin/tos-cn-i-qvj2lq49k0/19457c86a1e5473d857435f33b0446ba.jpg",
+        "page": "https://inf.news/en/entertainment/954f83c8effbf7cddb2e266f2a4dbe02.html"
+      }
+    ]
+  },
+  {
+    "id": "djt",
+    "name": "窦靖童",
+    "groupPhoto": false,
+    "title": "Portrait of Leah Dou",
+    "candidates": [
+      {
+        "url": "https://images.mubicdn.net/images/cast_member/871528/cache-990518-1723524013/image-w856.jpg",
+        "page": "https://mubi.com/en/cast/leah-dou"
+      }
+    ]
+  },
+  {
+    "id": "djy",
+    "name": "窦佳嫄",
+    "groupPhoto": false,
+    "title": "窦佳嫄舞台演出特写",
+    "candidates": [
+      {
+        "url": "https://d.ifengimg.com/q100/img1.ugc.ifeng.com/newugc/20200804/0/wemedia/f810924447a6a32bdfca42741e47e10846502265_size40_w546_h678.jpg",
+        "page": "https://ent.ifeng.com/c/7ydh0je0PLS"
+      }
+    ]
+  },
+  {
+    "id": "liyan",
+    "name": "李嫣",
+    "groupPhoto": false,
+    "title": "Li Yian’s Poised Return",
+    "candidates": [
+      {
+        "url": "https://cacnews.ca/data/attachment/portal/202508/09/gv1ok4mr0lx.webp",
+        "page": "https://cacnews.ca/177314.html"
+      }
+    ]
+  },
+  {
+    "id": "msc",
+    "name": "马思纯",
+    "groupPhoto": false,
+    "title": "Ma Sichun Portrait",
+    "candidates": [
+      {
+        "url": "https://images.mubicdn.net/images/cast_member/526453/cache-211204-1494456950/image-w856.jpg",
+        "page": "https://mubi.com/en/cast/ma-sichun"
+      }
+    ]
+  },
+  {
+    "id": "zdy",
+    "name": "周冬雨",
+    "groupPhoto": false,
+    "title": "Zhou Dongyu Portrait",
+    "candidates": [
+      {
+        "url": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5s9e0RtLDRg8adKPvIbYuXwvq8v.jpg",
+        "page": "https://www.themoviedb.org/person/145092"
+      }
+    ]
+  },
+  {
+    "id": "wcj",
+    "name": "王传君",
+    "groupPhoto": false,
+    "title": "Eric Wang Chuanjun Portrait",
+    "candidates": [
+      {
+        "url": "https://image.tmdb.org/t/p/w600_and_h900_face/ilFW1ONI5UILya7nC1SuqZtkGRG.jpg",
+        "page": "https://www.themoviedb.org/person/1329842"
+      }
+    ]
+  },
+  {
+    "id": "waa",
+    "name": "魏如萱",
+    "groupPhoto": false,
+    "title": "Waa Wei in Floral Embroidery",
+    "candidates": [
+      {
+        "url": "https://forgoodmusic.com.tw/upload/music/artists/66c44965e92f1.jpg",
+        "page": "https://forgoodmusic.com.tw/music/discography/waa_wei"
+      }
+    ]
+  },
+  {
+    "id": "xhz",
+    "name": "夏侯哲",
+    "groupPhoto": false,
+    "title": "Portrait in a Recording Studio",
+    "candidates": [
+      {
+        "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/61fdbb545c674405b8b62288f9d88261~tplv-xv4ileqgde-image.image",
+        "page": "https://m.baike.com/wikiid/4761802791121120702"
+      }
+    ]
+  }
+]
