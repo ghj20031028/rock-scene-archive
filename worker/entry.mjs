@@ -3,6 +3,14 @@
 const PERSON_SET=new Set(PERSON_IDS);
 const COOKIE="rock_visitor";
 const MAX_BODY=8192;
+// D1 may be provisioned automatically during the first deployment.
+// Each isolate initializes the idempotent schema once before serving interactions.
+let schemaReady=false;
+async function ensureSchema(db){
+  if(schemaReady)return;
+  await db.batch(SCHEMA_SQL.map(sql=>db.prepare(sql)));
+  schemaReady=true;
+}
 function visitor(request){
   const value=(request.headers.get("Cookie")||"").split(";").map(x=>x.trim()).find(x=>x.startsWith(COOKIE+"="))?.slice(COOKIE.length+1);
   return value&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value)?{id:value.toLowerCase(),fresh:false}:{id:crypto.randomUUID(),fresh:true};
@@ -59,6 +67,7 @@ export default {
       if((origin&&origin!==u.origin)||request.headers.get("Sec-Fetch-Site")==="cross-site")return output(request,v,{error:"不允许跨站操作。"},403);
     }
     try{
+      await ensureSchema(env.DB);
       if(route==="social"&&!commentId&&request.method==="GET")return output(request,v,await social(env.DB,id,v.id));
       if(route==="like"&&!commentId&&request.method==="PUT"){
         const data=await readJSON(request);

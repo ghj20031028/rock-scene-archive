@@ -8,9 +8,9 @@
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2Fghj20031028%2Frock-scene-archive)
 
-点击上面按钮，登录/注册 Cloudflare 并授权 GitHub。此流程可能复制一份仓库；选择新建 D1 数据库，绑定名保持为 **DB**。部署会自动应用初始化迁移并部署 Worker。首次设置完成后，在 Cloudflare 的 Workers & Pages 页面查看 Worker 的 **workers.dev** 地址，把该地址发给朋友即可。
+点击上面按钮，登录/注册 Cloudflare 并授权 GitHub。Wrangler 会为 DB 自动创建或关联 D1 数据库；首次打开人物互动时，Worker 会自动建立点赞和评论数据表。部署成功后，在 Cloudflare 的 Workers & Pages 页面查看 Worker 的 **workers.dev** 地址，把该地址发给朋友即可。
 
-若希望直接关联本仓库，在 [Cloudflare 控制台](https://dash.cloudflare.com/) 的 Workers & Pages 中创建 Worker 并连接 GitHub，选择此仓库。创建一个 D1 数据库，将其真实 UUID 填入 wrangler.jsonc 的 database_id（不要把占位 UUID 当作实际数据库），绑定保持 DB。构建命令 npm run build；部署命令 npm run deploy。部署前确保数据库迁移成功。
+直接关联本仓库时，构建命令保持 npm run build，部署命令保持 npx wrangler deploy。wrangler.jsonc 不包含占位 database_id，允许 Cloudflare 自动配置 D1。如果自动配置被权限限制，请在 D1 SQL database 中创建 rock-scene-archive-comments 数据库，将真实 UUID 填入 wrangler.jsonc 的 database_id，绑定名称保持 DB，再触发部署。
 
 - 本项目没有需要上传到 GitHub 的访问令牌或账号凭据。
 - 公共互动依赖服务器与 D1；匿名浏览器会收到随机身份 Cookie，点赞记录和评论会存储到数据库。清除 Cookie 后可能无法再删除以前的评论。
@@ -23,7 +23,7 @@
 
 ## 开发
 
-web/ 下是网页、样式、人物数据和互动前端。worker/entry.mjs 是后台接口；scripts/build.mjs 把网页打包进 Worker。drizzle/0000_interactions.sql 是数据库初始化迁移。
+web/ 下是网页、样式、人物数据和互动前端。worker/entry.mjs 是后台接口；scripts/build.mjs 把网页打包进 Worker。drizzle/0000_interactions.sql 是数据库初始化迁移。 首次运行会安全地初始化表结构，不覆盖已有的评论或点赞数据。
 
 本地构建：npm run build。服务器 API 测试：npm test（使用 Node.js 内置 SQLite 进行模拟测试）。
 
