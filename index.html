@@ -798,7 +798,7 @@ function renderGraph(){
    const hit=svgEl("path",{d,stroke:"transparent",fill:"none","stroke-width":14});
    const line=svgEl("path",{d,stroke:color,fill:"none","stroke-width":focused?3.8:linked?2.5:1.45,opacity,class:"edge-visible",...(isLead(e)?{"stroke-dasharray":"7 5"}:{})});
    const title=svgEl("title");title.textContent=byId[e.a].name+" · "+e.label+" · "+byId[e.b].name+"（"+e.period+"）";g.append(hit,line,title);edgeLayer.append(g);
-   if(showLabels&&(focused||linked&&!path)){const lx=(x1+2*mx+x2)/4,ly=(y1+2*my+y2)/4-4;textSvg(edgeLabels,e.label.length>11?e.label.slice(0,10)+"…":e.label,lx,ly,{"text-anchor":"middle",fill:color,class:"edge-label",opacity:focused?1:.86})}
+   if(showLabels&&(!path||focused)){const lx=(x1+2*mx+x2)/4,ly=(y1+2*my+y2)/4-4;textSvg(edgeLabels,e.label.length>11?e.label.slice(0,10)+"…":e.label,lx,ly,{"text-anchor":"middle",fill:color,class:"edge-label",opacity:focused||linked?1:.82})}
  });
  const ordered=[...nodes].sort((a,b)=>(a.id===selected?1:0)-(b.id===selected?1:0));
  ordered.forEach(n=>{
@@ -838,7 +838,7 @@ function renderFilters(){
  $("typeFilters").innerHTML=Object.entries(TYPES).map(([k,t])=>'<label class="check-row"><input type="checkbox" data-type="'+k+'" '+(types.has(k)?"checked":"")+'><span class="line-sample" style="background:'+t.color+'"></span><span>'+t.name+'</span><small class="filter-num">'+EDGES.filter(e=>e.type===k).length+'</small></label>').join("");
  $("verifiedOnly").checked=onlyVerified;
  $("coreMode").classList.toggle("selected",mode==="core");$("allMode").classList.toggle("selected",mode==="all");$("generationMode").classList.toggle("selected",mode==="generation");
- $("neighbor").classList.toggle("active",neighbors);$("neighbor").textContent=neighbors?"显示全网":"仅看关联";$("labels").classList.toggle("active",showLabels);
+ $("neighbor").classList.toggle("active",neighbors);$("neighbor").textContent=neighbors?"显示全网":"仅看关联";$("labels").classList.toggle("active",showLabels);$("labels").setAttribute("aria-pressed",String(showLabels));
  $("coreList").innerHTML=NODES.filter(n=>mode==="generation"?generationIDs.has(n.id)&&n.group!=="event":n.core).sort((a,b)=>Number(b.group==="young")-Number(a.group==="young")).map(n=>'<button class="person-mini '+(selected===n.id?"selected":"")+'" data-select="'+n.id+'">'+nhtml(n)+'<span class="person-meta">'+esc(n.name)+'</span><span class="degree">'+degree(n.id)+'</span></button>').join("");
 }
 function renderDetail(n){
