@@ -1,0 +1,18 @@
+import {readFile,writeFile,mkdir,cp} from "node:fs/promises";
+import {fileURLToPath} from "node:url";
+import path from "node:path";
+import vm from "node:vm";
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
+const fromWeb=async name=>readFile(path.join(root,"web",name),"utf8");
+const [template,css,data,social,app,entry]=await Promise.all(["index.html","style.css","data.js","social.js","app.js"].map(fromWeb).concat(readFile(path.join(root,"worker","entry.mjs"),"utf8")));
+const ids=vm.runInNewContext(data+"\n;NODES.filter(n=>n.group!=='event').map(n=>n.id)");
+const html=template.replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+css+'</style>').replace('<script src="data.js"></script><script src="social.js"></script><script src="app.js"></script>',()=>[data,social,app].map(x=>'<script>'+x.replace(/<\/script/gi,"<\\/script")+'</script>').join(""));
+if(html.includes('src="data.js"')||html.includes('src="social.js"')||html.includes('src="app.js"'))throw new Error("HTML assets failed to inline");
+const dist=path.join(root,"dist");
+await mkdir(path.join(dist,"server"),{recursive:true});
+await writeFile(path.join(dist,"server","index.js"),"const SITE_HTML="+JSON.stringify(html)+";\nconst PERSON_IDS="+JSON.stringify(ids)+";\n"+entry,"utf8");
+await writeFile(path.join(root,"index.html"),html,"utf8");
+await cp(path.join(root,"drizzle"),path.join(dist,"drizzle"),{recursive:true});
+try{await mkdir(path.join(dist,".openai"),{recursive:true});await cp(path.join(root,".openai","hosting.json"),path.join(dist,".openai","hosting.json"))}catch(e){if(e.code!=="ENOENT")throw e}
+console.log("Built "+ids.length+" person interactions; "+html.length+" chars");
+
